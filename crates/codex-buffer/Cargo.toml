@@ -1,0 +1,15 @@
+[package]
+name = "codex-buffer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+codex-core.workspace = true
+ropey.workspace = true
+thiserror.workspace = true
+serde.workspace = true
+unicode-segmentation.workspace = true
+unicode-width.workspace = true
+smol_str.workspace = true

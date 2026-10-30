@@ -1,0 +1,17 @@
+[package]
+name = "codex-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+codex-core.workspace = true
+codex-buffer.workspace = true
+codex-syntax.workspace = true
+codex-config.workspace = true
+codex-editor.workspace = true
+gpui.workspace = true
+unicode-segmentation.workspace = true
+unicode-width.workspace = true
+smol_str.workspace = true

@@ -1,0 +1,64 @@
+[workspace]
+members = [
+    "crates/codex-core",
+    "crates/codex-buffer",
+    "crates/codex-syntax",
+    "crates/codex-config",
+    "crates/codex-editor",
+    "crates/codex-ui",
+    "crates/codex-app",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["CodeX Team"]
+license = "Apache-2.0"
+repository = "https://github.com/codex-editor/codex"
+
+[workspace.dependencies]
+# Internal workspace crates
+codex-core = { path = "crates/codex-core" }
+codex-buffer = { path = "crates/codex-buffer" }
+codex-syntax = { path = "crates/codex-syntax" }
+codex-config = { path = "crates/codex-config" }
+codex-editor = { path = "crates/codex-editor" }
+codex-ui = { path = "crates/codex-ui" }
+
+# GUI & Graphics
+gpui = "0.2.2"
+
+# Core Data Structures & Text Processing
+ropey = "1.6.1"
+unicode-segmentation = "1.12"
+unicode-width = "0.2"
+smol_str = "0.2"
+smallvec = "1.13"
+
+# Async & Concurrency
+tokio = { version = "1.40", features = ["full"] }
+parking_lot = "0.12"
+flume = "0.11"
+
+# Serialization & Config
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+toml = "0.8"
+
+# Error Handling
+thiserror = "2.0"
+anyhow = "1.0"
+tracing = "0.1"
+
+# Pinned libc for Linux xattr-0.2.3 compatibility
+libc = "=0.2.189"
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+missing_debug_implementations = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+dbg_macro = "deny"
+todo = "warn"
