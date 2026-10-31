@@ -5,17 +5,19 @@ members = [
     "crates/codex-syntax",
     "crates/codex-config",
     "crates/codex-editor",
+    "crates/codex-runner",
     "crates/codex-ui",
     "crates/codex-app",
 ]
+default-members = ["crates/codex-app"]
 resolver = "2"
 
 [workspace.package]
 version = "0.1.0"
 edition = "2021"
-authors = ["CodeX Team"]
+authors = ["Nodus Code Team"]
 license = "Apache-2.0"
-repository = "https://github.com/codex-editor/codex"
+repository = "https://github.com/dropt1mx0/Nodus-Code-.git"
 
 [workspace.dependencies]
 # Internal workspace crates
@@ -24,7 +26,9 @@ codex-buffer = { path = "crates/codex-buffer" }
 codex-syntax = { path = "crates/codex-syntax" }
 codex-config = { path = "crates/codex-config" }
 codex-editor = { path = "crates/codex-editor" }
+codex-runner = { path = "crates/codex-runner" }
 codex-ui = { path = "crates/codex-ui" }
+tempfile = "3.27"
 
 # GUI & Graphics
 gpui = "0.2.2"

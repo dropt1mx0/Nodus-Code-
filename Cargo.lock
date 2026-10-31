@@ -969,6 +969,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "codex-runner"
+version = "0.1.0"
+dependencies = [
+ "codex-core",
+ "flume",
+ "parking_lot",
+ "serde",
+ "tempfile",
+ "thiserror 2.0.21",
+ "tracing",
+]
+
+[[package]]
 name = "codex-syntax"
 version = "0.1.0"
 dependencies = [
@@ -987,7 +1000,9 @@ dependencies = [
  "codex-config",
  "codex-core",
  "codex-editor",
+ "codex-runner",
  "codex-syntax",
+ "flume",
  "gpui",
  "smol_str",
  "unicode-segmentation",

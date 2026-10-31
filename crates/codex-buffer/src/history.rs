@@ -16,7 +16,11 @@ pub struct Edit {
 
 impl Edit {
     /// Creates a new `Edit`.
-    pub fn new(range: Range<usize>, inserted: impl Into<String>, deleted: impl Into<String>) -> Self {
+    pub fn new(
+        range: Range<usize>,
+        inserted: impl Into<String>,
+        deleted: impl Into<String>,
+    ) -> Self {
         Self {
             range,
             inserted: inserted.into(),

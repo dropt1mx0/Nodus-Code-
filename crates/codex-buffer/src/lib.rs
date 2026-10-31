@@ -37,6 +37,7 @@ impl TextBuffer {
     }
 
     /// Creates a `TextBuffer` initialized from a string slice.
+    #[allow(clippy::should_implement_trait)]
     pub fn from_str(text: &str) -> Self {
         Self {
             id: BufferId::next(),
@@ -75,7 +76,9 @@ impl TextBuffer {
             self.is_dirty = false;
             Ok(())
         } else {
-            Err(CodexError::Buffer("Buffer has no associated file path".to_string()))
+            Err(CodexError::Buffer(
+                "Buffer has no associated file path".to_string(),
+            ))
         }
     }
 
@@ -309,7 +312,10 @@ mod tests {
         assert!(buf.can_redo());
 
         assert!(buf.redo());
-        assert_eq!(buf.to_string(), "fn main() {\n    println!(\"hello\");\n}\n");
+        assert_eq!(
+            buf.to_string(),
+            "fn main() {\n    println!(\"hello\");\n}\n"
+        );
         assert!(buf.undo());
         assert_eq!(buf.to_string(), orig);
     }

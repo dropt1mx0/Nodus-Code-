@@ -1,27 +1,27 @@
-//! Codex — Native high-performance code editor and development environment.
+//! Nodus Code — Native high-performance code editor and development environment.
 
 use codex_buffer::TextBuffer;
 use codex_config::EditorConfig;
 use codex_editor::EditorState;
 use codex_ui::EditorView;
 use gpui::{
-    prelude::*, App, Application, Bounds, Focusable, WindowBounds, WindowOptions, px, size,
+    prelude::*, px, size, App, Application, Bounds, Focusable, WindowBounds, WindowOptions,
 };
 
-const INITIAL_CODE: &str = r#"//! Welcome to Project CodeX
+const INITIAL_CODE: &str = r#"//! Welcome to Nodus Code
 //! A high-performance native code editor built from first principles in Rust.
 
 use std::sync::Arc;
 
-pub struct CodeXEngine {
+pub struct NodusEngine {
     pub name: &'static str,
     pub version: &'static str,
 }
 
-impl CodeXEngine {
+impl NodusEngine {
     pub fn new() -> Self {
         Self {
-            name: "CodeX Native Editor",
+            name: "Nodus Code Native Editor",
             version: "0.1.0",
         }
     }
@@ -32,7 +32,7 @@ impl CodeXEngine {
 }
 
 fn main() {
-    let engine = CodeXEngine::new();
+    let engine = NodusEngine::new();
     engine.start();
 }
 "#;
@@ -54,7 +54,7 @@ fn main() {
             window.focus(&view.focus_handle(cx));
             view
         })
-        .expect("Failed to open CodeX main window");
+        .expect("Failed to open Nodus Code main window");
 
         cx.activate(true);
     });

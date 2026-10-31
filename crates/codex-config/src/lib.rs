@@ -81,23 +81,23 @@ impl Default for ThemeConfig {
     fn default() -> Self {
         // Premium dark graphite + electric blue accents
         Self {
-            background: ColorRgba::rgb(0x18, 0x18, 0x1b),             // #18181b Dark graphite
-            panel_background: ColorRgba::rgb(0x11, 0x18, 0x27),       // #111827 Deep navy surface
+            background: ColorRgba::rgb(0x18, 0x18, 0x1b), // #18181b Dark graphite
+            panel_background: ColorRgba::rgb(0x11, 0x18, 0x27), // #111827 Deep navy surface
             active_line_background: ColorRgba::rgba(0x27, 0x27, 0x2a, 0x66), // Subtle active line
-            selection_background: ColorRgba::rgba(0x3b, 0x82, 0xf6, 0x55),   // Electric blue selection
-            border: ColorRgba::rgb(0x27, 0x27, 0x2a),                 // #27272a Slate border
-            text: ColorRgba::rgb(0xf4, 0xf4, 0xf5),                   // #f4f4f5 High contrast text
-            muted_text: ColorRgba::rgb(0x71, 0x71, 0x7a),             // #71717a Muted line numbers
-            cursor: ColorRgba::rgb(0x60, 0xa5, 0xfa),                 // #60a5fa Electric blue cursor
-            accent: ColorRgba::rgb(0x3b, 0x82, 0xf6),                 // #3b82f6 Primary accent
+            selection_background: ColorRgba::rgba(0x3b, 0x82, 0xf6, 0x55), // Electric blue selection
+            border: ColorRgba::rgb(0x27, 0x27, 0x2a),                      // #27272a Slate border
+            text: ColorRgba::rgb(0xf4, 0xf4, 0xf5), // #f4f4f5 High contrast text
+            muted_text: ColorRgba::rgb(0x71, 0x71, 0x7a), // #71717a Muted line numbers
+            cursor: ColorRgba::rgb(0x60, 0xa5, 0xfa), // #60a5fa Electric blue cursor
+            accent: ColorRgba::rgb(0x3b, 0x82, 0xf6), // #3b82f6 Primary accent
             // Syntax
-            syntax_keyword: ColorRgba::rgb(0xf4, 0x3f, 0x5e),         // Rose
-            syntax_function: ColorRgba::rgb(0x38, 0xbd, 0xf8),        // Sky blue
-            syntax_type: ColorRgba::rgb(0xa7, 0x8b, 0xfa),            // Lavender
-            syntax_string: ColorRgba::rgb(0x34, 0xd3, 0x99),          // Emerald
-            syntax_number: ColorRgba::rgb(0xfb, 0xbf, 0x24),          // Amber
-            syntax_comment: ColorRgba::rgb(0x71, 0x71, 0x7a),         // Muted slate
-            syntax_operator: ColorRgba::rgb(0xe4, 0xe4, 0xe7),        // Light
+            syntax_keyword: ColorRgba::rgb(0xf4, 0x3f, 0x5e), // Rose
+            syntax_function: ColorRgba::rgb(0x38, 0xbd, 0xf8), // Sky blue
+            syntax_type: ColorRgba::rgb(0xa7, 0x8b, 0xfa),    // Lavender
+            syntax_string: ColorRgba::rgb(0x34, 0xd3, 0x99),  // Emerald
+            syntax_number: ColorRgba::rgb(0xfb, 0xbf, 0x24),  // Amber
+            syntax_comment: ColorRgba::rgb(0x71, 0x71, 0x7a), // Muted slate
+            syntax_operator: ColorRgba::rgb(0xe4, 0xe4, 0xe7), // Light
         }
     }
 }

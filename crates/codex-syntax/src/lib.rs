@@ -79,9 +79,9 @@ pub fn find_matching_bracket(buffer: &TextBuffer, char_idx: usize) -> Option<usi
 pub fn highlight_line_rust(line_text: &str, line_start_char: usize) -> Vec<HighlightSpan> {
     let mut spans = Vec::new();
     let keywords = [
-        "fn", "let", "mut", "pub", "struct", "enum", "impl", "trait", "use",
-        "mod", "match", "if", "else", "for", "while", "loop", "return", "const",
-        "static", "async", "await", "where", "type", "as", "ref", "self", "Self",
+        "fn", "let", "mut", "pub", "struct", "enum", "impl", "trait", "use", "mod", "match", "if",
+        "else", "for", "while", "loop", "return", "const", "static", "async", "await", "where",
+        "type", "as", "ref", "self", "Self",
     ];
 
     let chars: Vec<char> = line_text.chars().collect();
@@ -130,7 +130,7 @@ pub fn highlight_line_rust(line_text: &str, line_start_char: usize) -> Vec<Highl
                 SyntaxCategory::Keyword
             } else if i < len && chars[i] == '(' {
                 SyntaxCategory::Function
-            } else if word.chars().next().map_or(false, |c| c.is_uppercase()) {
+            } else if word.chars().next().is_some_and(|c| c.is_uppercase()) {
                 SyntaxCategory::Type
             } else {
                 SyntaxCategory::Variable
